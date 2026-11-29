@@ -4,9 +4,17 @@
         <description><![CDATA[Updates from local community organisations]]></description>
         <link>https://folke.world</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 28 Nov 2026 05:39:36 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 04:46:36 GMT</lastBuildDate>
         <atom:link href="https://folke.world/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[App 2.0 is here – tell us what you think]]></title>
+            <description><![CDATA[A new home screen, a directory sorted by category, Groups in Community and more. Have a look round and tell us what you think. The post App 2.0 is here – tell us what you think appeared first on Folkestone Music Town.]]></description>
+            <link>https://folkestonemusic.co.uk/app-2-0/</link>
+            <guid isPermaLink="false">https://folkestonemusic.co.uk/app-2-0/</guid>
+            <pubDate>Sat, 28 Nov 2026 09:36:25 GMT</pubDate>
+            <organisation>Folkestone Music Town</organisation>
+        </item>
         <item>
             <title><![CDATA[December 2026 Newsletter]]></title>
             <link>https://www.lyminge.org.uk/2026/11/27/december-2026-newsletter/</link>
@@ -93,6 +101,22 @@
             <guid isPermaLink="false">https://www.folkestone-tc.gov.uk/have-you-ever-thought-about-becoming-a-councillor/</guid>
             <pubDate>Mon, 16 Nov 2026 09:29:09 GMT</pubDate>
             <organisation>Folkestone Town Council</organisation>
+        </item>
+        <item>
+            <title><![CDATA[Christmas Opening Hours 2026]]></title>
+            <description><![CDATA[The post Christmas Opening Hours 2026 appeared first on Folkestone Rainbow Centre.]]></description>
+            <link>https://www.rainbow-centre.org/christmas-opening-hours-2026/</link>
+            <guid isPermaLink="false">https://www.rainbow-centre.org/christmas-opening-hours-2026/</guid>
+            <pubDate>Fri, 13 Nov 2026 17:03:44 GMT</pubDate>
+            <organisation>Rainbow Centre</organisation>
+        </item>
+        <item>
+            <title><![CDATA[The BIG Sleep Out – Your Way]]></title>
+            <description><![CDATA[Brave the BIG Sleep Out &#8211; Your Way and raise money for Rainbow Centre&#8217;s homeless work Why not have a BIG Sleep Out with your family, friends, club or pets! What is the BIG Sleep Out &#8211; Your Way? The BIG Sleep Out is an event designed to help raise funds and awareness of homelessness…]]></description>
+            <link>https://www.rainbow-centre.org/the-big-sleep-out-your-way-2026/</link>
+            <guid isPermaLink="false">https://www.rainbow-centre.org/the-big-sleep-out-your-way-2026/</guid>
+            <pubDate>Fri, 13 Nov 2026 13:40:31 GMT</pubDate>
+            <organisation>Rainbow Centre</organisation>
         </item>
         <item>
             <title><![CDATA[Bringing empty units back to life]]></title>
@@ -606,6 +630,14 @@
             <organisation>CT20 Projects CIC</organisation>
         </item>
         <item>
+            <title><![CDATA[Matthew’s Volunteering Journey]]></title>
+            <description><![CDATA[published 18/11/25 Article Update Since starting volunteering with us, Matthew has gone from strength to strength and we are so pleased to say he has now secured permanent employment, and he is continuing to volunteer for us too! Huge congratulations Matthew, the Warehouse Team and everyone at Rainb…]]></description>
+            <link>https://www.rainbow-centre.org/matthews-volunteering-journey/</link>
+            <guid isPermaLink="false">https://www.rainbow-centre.org/matthews-volunteering-journey/</guid>
+            <pubDate>Tue, 18 Nov 2025 13:41:29 GMT</pubDate>
+            <organisation>Rainbow Centre</organisation>
+        </item>
+        <item>
             <title><![CDATA[State and marginalisation: Brazil and the UK 1970-1990]]></title>
             <description><![CDATA[State and marginalisation: Brazil and the UK 1970-1990 Magdalena Araus Sieber # The Brazilian civil-military dictatorship (1964-1985) and Margaret Thatcher’s government in the UK (1979-1990) overlapped for several years. Despite crucial differences, most notably that Thatcher governed within a democ…]]></description>
             <link>https://www.ct-20.org/2025/11/17/state-and-marginalisation-brazil-and-the-uk-1970-1990/</link>
@@ -702,6 +734,22 @@
             <organisation>Hythe Environmental Community Group</organisation>
         </item>
         <item>
+            <title><![CDATA[Historic Annual Meeting highlights need for supported accommodation in Folkestone]]></title>
+            <description><![CDATA[On Friday, 4th July 2025, our charity held a special Annual Meeting, marking forty years since the Rainbow Centre was founded. Key figures from the organisation&#8217;s history shared their reflections on the charity&#8217;s past, while inspiring talks from Emeritus Professor Peter Taylor-Gooby (OBE…]]></description>
+            <link>https://www.rainbow-centre.org/historic-annual-meeting-highlights-need-for-supported-accommodation-in-folkestone/</link>
+            <guid isPermaLink="false">https://www.rainbow-centre.org/historic-annual-meeting-highlights-need-for-supported-accommodation-in-folkestone/</guid>
+            <pubDate>Wed, 16 Jul 2025 14:56:15 GMT</pubDate>
+            <organisation>Rainbow Centre</organisation>
+        </item>
+        <item>
+            <title><![CDATA[Ellis’ story]]></title>
+            <description><![CDATA[Homelessness can happen to anyone. Meet Ellis*. At 42 years old he became homeless, living in a tent and unable to afford even basic necessities. Ellis is a skilled carpenter and plasterer. He was in a relationship and had full-time employment. But when he and his partner split up, he turned to alco…]]></description>
+            <link>https://www.rainbow-centre.org/impact-story-ellis/</link>
+            <guid isPermaLink="false">https://www.rainbow-centre.org/impact-story-ellis/</guid>
+            <pubDate>Tue, 27 May 2025 13:08:15 GMT</pubDate>
+            <organisation>Rainbow Centre</organisation>
+        </item>
+        <item>
             <title><![CDATA[The Sports Trust Saves Folkestone Sports Centre]]></title>
             <description><![CDATA[The Sports Trust is delighted to announce that it has exchanged contracts to acquire the Folkestone Sports Centre. After many months of productive discussions with the Administrator and key stakeholders, it has finalised an agreement and anticipates taking ownership shortly. Dan Hulme, Chief Executi…]]></description>
             <link>https://rdhct.org.uk/sports/the-sports-trust-saves-folkestone-sports-centre/</link>
@@ -718,6 +766,14 @@
             <organisation>Folkestone Music Town</organisation>
         </item>
         <item>
+            <title><![CDATA[Hamlet Hotel Planning Application Accepted]]></title>
+            <description><![CDATA[19th March 2025 The Rainbow Centre is pleased to announce that yesterday, Folkestone and Hythe District Council, gave the green light for the conversion of a Folkestone hotel into accommodation for local people experiencing homelessness. Dr Peter Le Feuvre, the Chair of Trustees, confirmed that the …]]></description>
+            <link>https://www.rainbow-centre.org/hamlet-hotel-planning-application-accepted/</link>
+            <guid isPermaLink="false">https://www.rainbow-centre.org/hamlet-hotel-planning-application-accepted/</guid>
+            <pubDate>Wed, 19 Mar 2025 12:48:29 GMT</pubDate>
+            <organisation>Rainbow Centre</organisation>
+        </item>
+        <item>
             <title><![CDATA[Musical Walkabout]]></title>
             <description><![CDATA[The Musical Walkabout were able to run its Coastal Project through the summer of 2024 with the help of funds from RDHCT. The Walkabout works with people with dementia, their carers and health and social care professionals to enjoy music as a weekly event. The group sing songs in the Lower Leas Coast…]]></description>
             <link>https://rdhct.org.uk/miscellaneous/the-league-of-amiable-songsters/</link>
@@ -726,76 +782,20 @@
             <organisation>The Roger De Haan Charitable Trust</organisation>
         </item>
         <item>
+            <title><![CDATA[40 Challenges Fundraiser]]></title>
+            <description><![CDATA[This year the Rainbow Centre marks 40 years supporting the most vulnerable in our community. We want to raise 40K to help fund our vital services. Can you, or someone you know, help by taking one of our fun 40 Challenges? These fundraising activities are for individuals, the whole family or groups o…]]></description>
+            <link>https://www.rainbow-centre.org/40-challenges-for-40-years/</link>
+            <guid isPermaLink="false">https://www.rainbow-centre.org/40-challenges-for-40-years/</guid>
+            <pubDate>Wed, 12 Feb 2025 16:13:40 GMT</pubDate>
+            <organisation>Rainbow Centre</organisation>
+        </item>
+        <item>
             <title><![CDATA[SFF 2023]]></title>
             <description><![CDATA[Connect &#8211; Be Inspired &#8211; Collaborate; to create a more sustainable futures for our district. On Sat 29th April 2023 the Folkestone &amp; Hythe Sustainable Futures Forum bought together businesses, community groups and individuals to deliver inspiring talks and ideas from local professiona…]]></description>
             <link>https://sustainablefuturesforum.com/2025/02/01/1714/</link>
             <guid isPermaLink="false">https://sustainablefuturesforum.com/2025/02/01/1714/</guid>
             <pubDate>Sat, 01 Feb 2025 11:57:55 GMT</pubDate>
             <organisation>Sustainable Futures Forum</organisation>
-        </item>
-        <item>
-            <title><![CDATA[Fourth Wall Birthday Party]]></title>
-            <description><![CDATA[Join us to celebrate Fourth Wall Folkestone&#8217;s Fourth Birthday! On Friday 28 November, between 5-8pm, we&#8217;ll be opening up our Christmas-Not-Christmas Design + Art Fair late and cracking out the bubbles to mark our 4th anniversary. We&#8217;d love for you to join us! We&#8217;ve also annou…]]></description>
-            <link>https://fourthwallfolkestone.co.uk/fourth-wall-fourth-birthday/</link>
-            <guid isPermaLink="false">https://fourthwallfolkestone.co.uk/fourth-wall-fourth-birthday/</guid>
-            <pubDate>Thu, 30 Jan 2025 16:55:00 GMT</pubDate>
-            <organisation>Fourth Wall Folkestone</organisation>
-        </item>
-        <item>
-            <title><![CDATA[Still Sick of It]]></title>
-            <description><![CDATA[Still Sick Of It is a multidisciplinary series of creative events, talks, exhibitions and workshops exploring Women’s Health and diet culture because we&#8217;re STILL SICK OF IT! The Joy Of Fat: Mellissa Monsoon01-31 August A powerful exhibition that celebrates body diversity and challenges stigma.…]]></description>
-            <link>https://fourthwallfolkestone.co.uk/still-sick-of-it/</link>
-            <guid isPermaLink="false">https://fourthwallfolkestone.co.uk/still-sick-of-it/</guid>
-            <pubDate>Wed, 29 Jan 2025 13:01:00 GMT</pubDate>
-            <organisation>Fourth Wall Folkestone</organisation>
-        </item>
-        <item>
-            <title><![CDATA[Closing Celebrations]]></title>
-            <description><![CDATA[It&#8217;s a wrap for Still Sick Of It!Fri 31 OctDrop in: 12:00-16:00 Join Sarah Lloyd (Still Sick of It Curator / Fourth Wall Folkestone Director) for an informal mingle and chat to celebrate and round off the Still Sick of It programme. This is an open invite for anyone who has been along to any o…]]></description>
-            <link>https://fourthwallfolkestone.co.uk/closing-celebrations/</link>
-            <guid isPermaLink="false">https://fourthwallfolkestone.co.uk/closing-celebrations/</guid>
-            <pubDate>Tue, 28 Jan 2025 14:51:00 GMT</pubDate>
-            <organisation>Fourth Wall Folkestone</organisation>
-        </item>
-        <item>
-            <title><![CDATA[Welcome to the Gutenberg Editor]]></title>
-            <description><![CDATA[Of Mountains &amp; Printing Presses The goal of this new editor is to make adding rich content to WordPress simple and enjoyable. This whole post is composed of pieces of content—somewhat similar to LEGO bricks—that you can move around and interact with. Move your cursor around and you&#8217;ll noti…]]></description>
-            <link>https://treatmeright.org.uk/2024/09/18/welcome-to-the-gutenberg-editor/</link>
-            <guid isPermaLink="false">https://treatmeright.org.uk/2024/09/18/welcome-to-the-gutenberg-editor/</guid>
-            <pubDate>Wed, 18 Sep 2024 18:21:02 GMT</pubDate>
-            <organisation>Treat Me Right CIC</organisation>
-        </item>
-        <item>
-            <title><![CDATA[Announcing the Future Sound of Folkestone!]]></title>
-            <description><![CDATA[The post Announcing the Future Sound of Folkestone! appeared first on Folkestone Music Town.]]></description>
-            <link>https://folkestonemusic.co.uk/announcing-the-future-sound-of-folkestone/</link>
-            <guid isPermaLink="false">https://folkestonemusic.co.uk/announcing-the-future-sound-of-folkestone/</guid>
-            <pubDate>Tue, 11 Jun 2024 19:45:42 GMT</pubDate>
-            <organisation>Folkestone Music Town</organisation>
-        </item>
-        <item>
-            <title><![CDATA[Screen South – Music Videos in May Showcase]]></title>
-            <description><![CDATA[The post Screen South – Music Videos in May Showcase appeared first on Folkestone Music Town.]]></description>
-            <link>https://folkestonemusic.co.uk/screen-south-music-videos-in-may-showcase/</link>
-            <guid isPermaLink="false">https://folkestonemusic.co.uk/screen-south-music-videos-in-may-showcase/</guid>
-            <pubDate>Thu, 16 May 2024 20:16:08 GMT</pubDate>
-            <organisation>Folkestone Music Town</organisation>
-        </item>
-        <item>
-            <title><![CDATA[Blue Reef Festival (Maidstone) – Exclusive Discount]]></title>
-            <description><![CDATA[Exciting news! Folkestone Music Town CIC has teamed up with Blue Reef Festival to celebrate music and festival enthusiasts. We are thrilled to be able to offer a special discount code, giving Folkestone Music Town supporters 20% off tickets throughout May. Get ready for a month filled with music at …]]></description>
-            <link>https://folkestonemusic.co.uk/blue-reef-festival-maidstone-exclusive-discount/</link>
-            <guid isPermaLink="false">https://folkestonemusic.co.uk/blue-reef-festival-maidstone-exclusive-discount/</guid>
-            <pubDate>Fri, 26 Apr 2024 20:43:00 GMT</pubDate>
-            <organisation>Folkestone Music Town</organisation>
-        </item>
-        <item>
-            <title><![CDATA[FMT Awarded Arts Council Funding]]></title>
-            <description><![CDATA[We are delighted to share that Arts Council England has awarded Folkestone Music Town a grant for its development in 2024. The grant will enable FMT to directly support local music venues and artists ‘to try something new’ through an exciting programme of gigs called ‘The Future Sound of Folkestone.…]]></description>
-            <link>https://folkestonemusic.co.uk/fmt-awarded-arts-council-funding/</link>
-            <guid isPermaLink="false">https://folkestonemusic.co.uk/fmt-awarded-arts-council-funding/</guid>
-            <pubDate>Wed, 17 Apr 2024 12:56:10 GMT</pubDate>
-            <organisation>Folkestone Music Town</organisation>
         </item>
     </channel>
 </rss>
