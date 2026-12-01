@@ -4,9 +4,25 @@
         <description><![CDATA[Updates from local community organisations]]></description>
         <link>https://folke.world</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 19:44:22 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 00:42:18 GMT</lastBuildDate>
         <atom:link href="https://folke.world/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Working together to shape summer 2027]]></title>
+            <description><![CDATA[Efforts to continue improving the summer experience for residents, visitors and businesses in the district next year are already underway.]]></description>
+            <link>https://www.folkestone-hythe.gov.uk/news/article/473/working-together-to-shape-summer-2027</link>
+            <guid isPermaLink="false">https://www.folkestone-hythe.gov.uk/news/article/473/working-together-to-shape-summer-2027</guid>
+            <pubDate>Mon, 30 Nov 2026 12:31:00 GMT</pubDate>
+            <organisation>Folkestone &amp; Hythe District Council</organisation>
+        </item>
+        <item>
+            <title><![CDATA[Walk of Kings 2027]]></title>
+            <description><![CDATA[The post Walk of Kings 2027 appeared first on Folkestone Rainbow Centre.]]></description>
+            <link>https://www.rainbow-centre.org/walk-of-kings/</link>
+            <guid isPermaLink="false">https://www.rainbow-centre.org/walk-of-kings/</guid>
+            <pubDate>Mon, 30 Nov 2026 11:11:18 GMT</pubDate>
+            <organisation>Rainbow Centre</organisation>
+        </item>
         <item>
             <title><![CDATA[App 2.0 is here – tell us what you think]]></title>
             <description><![CDATA[A new home screen, a directory sorted by category, Groups in Community and more. Have a look round and tell us what you think. The post App 2.0 is here – tell us what you think appeared first on Folkestone Music Town.]]></description>
@@ -409,14 +425,6 @@
             <organisation>The Sandgate Society</organisation>
         </item>
         <item>
-            <title><![CDATA[Council signs up to support Folkestone's Grace Hill Project ]]></title>
-            <description><![CDATA[The Grace Hill Steering Group has announced a significant milestone in its ongoing work, with a Memorandum of Understanding (MoU) now formally signed by all community partners.]]></description>
-            <link>https://www.folkestone-hythe.gov.uk/news/article/453/council-signs-up-to-support-folkestone-s-grace-hill-project</link>
-            <guid isPermaLink="false">https://www.folkestone-hythe.gov.uk/news/article/453/council-signs-up-to-support-folkestone-s-grace-hill-project</guid>
-            <pubDate>Fri, 11 Sep 2026 11:27:00 GMT</pubDate>
-            <organisation>Folkestone &amp; Hythe District Council</organisation>
-        </item>
-        <item>
             <title><![CDATA[September 2026 Newsletter]]></title>
             <link>https://www.lyminge.org.uk/2026/08/29/september-2026-newsletter/</link>
             <guid isPermaLink="false">https://www.lyminge.org.uk/2026/08/29/september-2026-newsletter/</guid>
@@ -788,14 +796,6 @@
             <guid isPermaLink="false">https://www.rainbow-centre.org/40-challenges-for-40-years/</guid>
             <pubDate>Wed, 12 Feb 2025 16:13:40 GMT</pubDate>
             <organisation>Rainbow Centre</organisation>
-        </item>
-        <item>
-            <title><![CDATA[SFF 2023]]></title>
-            <description><![CDATA[Connect &#8211; Be Inspired &#8211; Collaborate; to create a more sustainable futures for our district. On Sat 29th April 2023 the Folkestone &amp; Hythe Sustainable Futures Forum bought together businesses, community groups and individuals to deliver inspiring talks and ideas from local professiona…]]></description>
-            <link>https://sustainablefuturesforum.com/2025/02/01/1714/</link>
-            <guid isPermaLink="false">https://sustainablefuturesforum.com/2025/02/01/1714/</guid>
-            <pubDate>Sat, 01 Feb 2025 11:57:55 GMT</pubDate>
-            <organisation>Sustainable Futures Forum</organisation>
         </item>
     </channel>
 </rss>
