@@ -4,9 +4,17 @@
         <description><![CDATA[Updates from local community organisations]]></description>
         <link>https://folke.world</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 00:42:18 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 14:12:58 GMT</lastBuildDate>
         <atom:link href="https://folke.world/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Key council updates straight to your phone]]></title>
+            <description><![CDATA[Residents can now receive important information directly by signing up to Folkestone & Hythe District Council’s new WhatsApp channel.]]></description>
+            <link>https://www.folkestone-hythe.gov.uk/news/article/474/key-council-updates-straight-to-your-phone</link>
+            <guid isPermaLink="false">https://www.folkestone-hythe.gov.uk/news/article/474/key-council-updates-straight-to-your-phone</guid>
+            <pubDate>Tue, 01 Dec 2026 07:52:00 GMT</pubDate>
+            <organisation>Folkestone &amp; Hythe District Council</organisation>
+        </item>
         <item>
             <title><![CDATA[Working together to shape summer 2027]]></title>
             <description><![CDATA[Efforts to continue improving the summer experience for residents, visitors and businesses in the district next year are already underway.]]></description>
@@ -213,14 +221,6 @@
             <organisation>The Lyminge Association</organisation>
         </item>
         <item>
-            <title><![CDATA[Grace Hill Community Consultation]]></title>
-            <description><![CDATA[Shaping the Future of Grace Hill Folkestone Town Council is exploring how best to secure the long-term future of 2 Grace Hill, the former library building now owned by the Town Council. In 2026, the Council acquired Grace Hill to ensure this important historic building remained in community ownershi…]]></description>
-            <link>https://www.folkestone-tc.gov.uk/grace-hill-community-consultation/</link>
-            <guid isPermaLink="false">https://www.folkestone-tc.gov.uk/grace-hill-community-consultation/</guid>
-            <pubDate>Mon, 26 Oct 2026 12:33:50 GMT</pubDate>
-            <organisation>Folkestone Town Council</organisation>
-        </item>
-        <item>
             <title><![CDATA[7th November – Free Son et Lumière Remembrance Parade]]></title>
             <description><![CDATA[For full details, see the event page. The post 7th November – Free Son et Lumière Remembrance Parade first appeared on New Folkestone Society.]]></description>
             <link>https://www.newfolkestonesociety.org.uk/7th-november-free-son-et-lumiere-remembrance-parade/</link>
@@ -363,14 +363,6 @@
             <organisation>Folkestone &amp; Hythe District Council</organisation>
         </item>
         <item>
-            <title><![CDATA[Residents have to leave homes after hotel fire]]></title>
-            <description><![CDATA[Residents living near to the fire-damaged Grand Burstin Hotel in Folkestone have been relocated for safety reasons.]]></description>
-            <link>https://www.folkestone-hythe.gov.uk/news/article/454/residents-have-to-leave-homes-after-hotel-fire</link>
-            <guid isPermaLink="false">https://www.folkestone-hythe.gov.uk/news/article/454/residents-have-to-leave-homes-after-hotel-fire</guid>
-            <pubDate>Sat, 19 Sep 2026 22:45:00 GMT</pubDate>
-            <organisation>Folkestone &amp; Hythe District Council</organisation>
-        </item>
-        <item>
             <title><![CDATA[Garage Sale Map September 2026]]></title>
             <link>https://www.lyminge.org.uk/2026/09/18/garage-sale-map-september-2026/</link>
             <guid isPermaLink="false">https://www.lyminge.org.uk/2026/09/18/garage-sale-map-september-2026/</guid>
@@ -453,6 +445,14 @@
             <guid isPermaLink="false">https://hytheenvironmental.community/super-nature-film-at-folkestone-silver-screen/</guid>
             <pubDate>Wed, 19 Aug 2026 09:40:14 GMT</pubDate>
             <organisation>Hythe Environmental Community Group</organisation>
+        </item>
+        <item>
+            <title><![CDATA[Celebrating the Commonwealth Games in Folkestone!]]></title>
+            <description><![CDATA[&nbsp; Held every four years since 1930, the Games is an international sporting event for countries that are part of the Commonwealth of Nations, a voluntary association of 56 sovereign states which serves as a platform for cooperation and friendship. This time the Games were staged from 23 July 202…]]></description>
+            <link>https://www.folkestone-tc.gov.uk/celebrating-the-commonwealth-games-in-folkestone/</link>
+            <guid isPermaLink="false">https://www.folkestone-tc.gov.uk/celebrating-the-commonwealth-games-in-folkestone/</guid>
+            <pubDate>Wed, 05 Aug 2026 11:14:12 GMT</pubDate>
+            <organisation>Folkestone Town Council</organisation>
         </item>
         <item>
             <title><![CDATA[August 2026 Newsletter]]></title>
