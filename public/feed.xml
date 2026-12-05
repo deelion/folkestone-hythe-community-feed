@@ -4,9 +4,17 @@
         <description><![CDATA[Updates from local community organisations]]></description>
         <link>https://folke.world</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 12:12:24 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 05:23:52 GMT</lastBuildDate>
         <atom:link href="https://folke.world/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Become a LayerCake community curator!]]></title>
+            <description><![CDATA[Today, Folkestone Fringe is announcing a grant from The National Lottery Heritage Fund for LayerCake: Beating the Bounds of Folkestone’s Workers’ Heritage, a community-led project that will record the town’s working history and give the people who lived it the power to decide what Folkestone remembe…]]></description>
+            <link>https://www.folkestonemuseum.co.uk/2026/12/04/become-a-layercake-community-curator/</link>
+            <guid isPermaLink="false">https://www.folkestonemuseum.co.uk/2026/12/04/become-a-layercake-community-curator/</guid>
+            <pubDate>Fri, 04 Dec 2026 13:05:42 GMT</pubDate>
+            <organisation>Folkestone Museum</organisation>
+        </item>
         <item>
             <title><![CDATA[Key council updates straight to your phone]]></title>
             <description><![CDATA[Residents can now receive important information directly by signing up to Folkestone & Hythe District Council’s new WhatsApp channel.]]></description>
@@ -788,14 +796,6 @@
             <guid isPermaLink="false">https://rdhct.org.uk/miscellaneous/the-league-of-amiable-songsters/</guid>
             <pubDate>Wed, 19 Feb 2025 09:59:07 GMT</pubDate>
             <organisation>The Roger De Haan Charitable Trust</organisation>
-        </item>
-        <item>
-            <title><![CDATA[40 Challenges Fundraiser]]></title>
-            <description><![CDATA[This year the Rainbow Centre marks 40 years supporting the most vulnerable in our community. We want to raise 40K to help fund our vital services. Can you, or someone you know, help by taking one of our fun 40 Challenges? These fundraising activities are for individuals, the whole family or groups o…]]></description>
-            <link>https://www.rainbow-centre.org/40-challenges-for-40-years/</link>
-            <guid isPermaLink="false">https://www.rainbow-centre.org/40-challenges-for-40-years/</guid>
-            <pubDate>Wed, 12 Feb 2025 16:13:40 GMT</pubDate>
-            <organisation>Rainbow Centre</organisation>
         </item>
     </channel>
 </rss>
