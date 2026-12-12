@@ -4,9 +4,17 @@
         <description><![CDATA[Updates from local community organisations]]></description>
         <link>https://folke.world</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 05:01:22 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 04:51:25 GMT</lastBuildDate>
         <atom:link href="https://folke.world/feed.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Species can spread their wings]]></title>
+            <description><![CDATA[The rare White-Letter Hairstreak butterfly will see its habitat grow in the district thanks to some new planting at West Hythe.]]></description>
+            <link>https://www.folkestone-hythe.gov.uk/news/article/476/species-can-spread-their-wings</link>
+            <guid isPermaLink="false">https://www.folkestone-hythe.gov.uk/news/article/476/species-can-spread-their-wings</guid>
+            <pubDate>Fri, 11 Dec 2026 12:10:00 GMT</pubDate>
+            <organisation>Folkestone &amp; Hythe District Council</organisation>
+        </item>
         <item>
             <title><![CDATA[The importance of local in national decisions]]></title>
             <description><![CDATA[Folkestone & Hythe District Council is calling for “structured and meaningful engagement” with local authorities over the mapping of future solar development.]]></description>
@@ -339,14 +347,6 @@
             <guid isPermaLink="false">https://www.folkestone-tc.gov.uk/the-town-mayors-community-awards-2026/</guid>
             <pubDate>Fri, 02 Oct 2026 10:30:23 GMT</pubDate>
             <organisation>Folkestone Town Council</organisation>
-        </item>
-        <item>
-            <title><![CDATA[Flats re-opened following Folkestone hotel fire]]></title>
-            <description><![CDATA[Residents who had to leave their homes following the Grand Burstin Hotel fire in Folkestone are now able to return to their flats.]]></description>
-            <link>https://www.folkestone-hythe.gov.uk/news/article/456/flats-re-opened-following-folkestone-hotel-fire</link>
-            <guid isPermaLink="false">https://www.folkestone-hythe.gov.uk/news/article/456/flats-re-opened-following-folkestone-hotel-fire</guid>
-            <pubDate>Thu, 01 Oct 2026 10:45:00 GMT</pubDate>
-            <organisation>Folkestone &amp; Hythe District Council</organisation>
         </item>
         <item>
             <title><![CDATA[Lyminge Association AGM 2026]]></title>
